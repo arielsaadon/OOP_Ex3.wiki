@@ -13,4 +13,4 @@
 | plot_graph(self) -> None: | Plots the graph |
 | bfs(self, src: int, out: bool) -> list: | BFS algorithm |
 | dijkstra(self, src)-> Dict: | Dijkstra algorithm |
-| __str__(self): |
+| __str__(self): | Print the graph |
