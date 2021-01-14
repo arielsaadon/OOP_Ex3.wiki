@@ -19,4 +19,4 @@
 
 ### We did a comparison on each function, we took random vertices and we averaged the results:
 
-<img src="https://github.com/arielsaadon/OOP_Ex3/blob/main/resources/RunTime.png" width="11000" height="700">  
+<img src="https://github.com/arielsaadon/OOP_Ex3/blob/main/resources/RunTime.png" width="11000" height="600">  
