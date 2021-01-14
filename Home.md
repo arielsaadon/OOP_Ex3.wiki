@@ -17,4 +17,4 @@ The assignment made up of three parts :
   - Diagram of class:  
      <img src="https://github.com/arielsaadon/OOP_Ex3/blob/main/resources/GraphAlgo.jpg" width="400" height="550">
 
-- Part C - Compare the code you wrote against parallel solutions (Java,Python,NetworkX). 
+- Part C - Compare the code you wrote against parallel solutions ([Java](https://github.com/yakovElkobi/OOP_ex2),[Python](https://github.com/arielsaadon/OOP_Ex3),[NetworkX](https://github.com/networkx/networkx)). 
