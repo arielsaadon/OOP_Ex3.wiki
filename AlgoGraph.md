@@ -19,7 +19,7 @@
 In this class we use algorithms.<br>
 * connected_component:<br>
   Sand to bfs first out_edges then sand the in_edges, stored in tow lists what is comes back from bfs one for out_edges other for in_edges.
-  Do and return a list.
+  Do and intersection between them and return a list.
 * BFS
 This non-recursive implementation is similar to the non-recursive implementation of depth-first search, but differs from it in two ways:
 1. it uses a queue (First In First Out) instead of a stack and
