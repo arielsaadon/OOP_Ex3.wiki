@@ -15,3 +15,28 @@
 | bfs(self, src: int, out: bool) -> list: | BFS algorithm |
 | dijkstra(self, src)-> Dict: | Dijkstra algorithm |
 | __str__(self): | Print the graph |
+
+In this class we use algorithms.<br>
+* connected_component:
+  Sand to bfs first out_edges then sand the in_edges, stored in tow lists what is comes back from bfs one for out_edges other for in_edges.
+  Do and return a list.
+* BFS
+This non-recursive implementation is similar to the non-recursive implementation of depth-first search, but differs from it in two ways:
+1. it uses a queue (First In First Out) instead of a stack and
+2. it checks whether a vertex has been discovered before enqueueing the vertex rather than delaying this check until the vertex is dequeued from the queue
+ time complexity can be expressed as O(|V|+|E|)
+
+* connected_components:
+  Store all the keys in a list(temp) and pass in loop countinue until is not empty and sends to "connected_component" stored in tow list(scc) what is comes back and remove from list(temp) the vertices that appear in the list(scc).
+
+* BFS algorithm:<br>
+
+![](https://upload.wikimedia.org/wikipedia/commons/4/46/Animated_BFS.gif)
+
+https://en.wikipedia.org/wiki/Breadth-first_search
+
+* Dijkstra's Algorithm:<br>
+
+![](https://upload.wikimedia.org/wikipedia/commons/5/57/Dijkstra_Animation.gif)
+
+https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
