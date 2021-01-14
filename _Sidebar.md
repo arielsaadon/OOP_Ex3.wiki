@@ -13,4 +13,4 @@
 
 **Part-C**
 
-*
+* [Comparisons](https://github.com/arielsaadon/OOP_Ex3/wiki/Comparisons)
