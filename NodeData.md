@@ -1,4 +1,8 @@
-This class we implements "Node".  
+This class we implements "Node". 
+ 
+- Diagram of class:  
+  <img src="https://github.com/arielsaadon/OOP_Ex3/blob/main/resources/NodeData.jpg" width="400" height="300">
+
 - The functions:
 
 | Name | Description |
