@@ -17,6 +17,6 @@
 - **Processor: Intel(R) Core(TM) i5-4440 CPU @ 3.10GHz**  
 - **RAM Memory: 12 GB DDR3 1600MHz**
 
-### We did a comparison on each function, we took random vertices and we averaged the results:
+### We did a comparison on each function, we took random vertices and we averaged the [results](https://github.com/arielsaadon/OOP_Ex3/blob/main/resources/RunTime.png):
 
 <img src="https://github.com/arielsaadon/OOP_Ex3/blob/main/resources/RunTime.png" width="11000" height="500">  
