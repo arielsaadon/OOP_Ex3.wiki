@@ -3,7 +3,7 @@
 
 | Name | Description |
 |------|-------------|
-| __init__(self, graph: DiGraph = None): | Init the graph on which this set of algorithms operates on |
+| __init__(self, graph: DiGraph = None)-> None: | Init the graph on which this set of algorithms operates on |
 | get_graph(self) -> GraphInterface: | return: the directed graph on which the algorithm works on |
 | connected_component(self, id1: int) -> list: | Finds the Strongly Connected Component(SCC) that node id1 is a part of |
 | connected_components(self) -> List[list]: | Finds all the Strongly Connected Component(SCC) in the graph |
