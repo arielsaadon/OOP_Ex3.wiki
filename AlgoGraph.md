@@ -17,7 +17,7 @@
 | __str__(self): | Print the graph |
 
 In this class we use algorithms.<br>
-* connected_component:
+* connected_component:<br>
   Sand to bfs first out_edges then sand the in_edges, stored in tow lists what is comes back from bfs one for out_edges other for in_edges.
   Do and return a list.
 * BFS
@@ -26,7 +26,7 @@ This non-recursive implementation is similar to the non-recursive implementation
 2. it checks whether a vertex has been discovered before enqueueing the vertex rather than delaying this check until the vertex is dequeued from the queue
  time complexity can be expressed as O(|V|+|E|)
 
-* connected_components:
+* connected_components:<br>
   Store all the keys in a list(temp) and pass in loop countinue until is not empty and sends to "connected_component" stored in tow list(scc) what is comes back and remove from list(temp) the vertices that appear in the list(scc).
 
 * BFS algorithm:<br>
