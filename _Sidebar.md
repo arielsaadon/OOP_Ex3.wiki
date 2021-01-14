@@ -4,6 +4,7 @@
 
 **Part-A**
 
+* [NodeData](https://github.com/arielsaadon/OOP_Ex3/wiki/NodeData)
 * [DiGraph](https://github.com/arielsaadon/OOP_Ex3/wiki/DiGraph)
 
 **Part-B**
