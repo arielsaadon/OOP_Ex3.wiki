@@ -11,5 +11,6 @@
 | save_to_json(self, file_name: str) -> bool: | Saves the graph in JSON format to a file |
 | load_from_json(self, file_name: str) -> bool: | Loads a graph from a json file |
 | plot_graph(self) -> None: | Plots the graph |
-| bfs(directed_weighted_graph g, int src) | BFS algorithm |
-| dijkstra(int src) | Dijkstra algorithm |
+| bfs(self, src: int, out: bool) -> list: | BFS algorithm |
+| dijkstra(self, src)-> Dict: | Dijkstra algorithm |
+| __str__(self): |
